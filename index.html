@@ -1,25 +1,44 @@
 <html>
-    <head>
-        <link rel="stylesheet" href="index.css">
-        <title>
-            IT Infrastructure Monitoring Dashboard
-        </title>
-    </head>
-    <body class="body">
-        <h1 class="center" id="main-title">
-            IT Infrastructure Monitoring Dashboard
-        </h1>
-        <div class="box" id="total">
-            <p class="true-center"> total </p>
-        </div>
-        <div class="box" id="online">
-            <p class="true-center"> online </p>
-        </div>
-        <div class="box" id="offline">
-            <p class="true-center"> offline </p>
-        </div>
-        <div class="box" id="warning">
-            <p class="true-center"> warning </p>
-        </div>
-    </body>
+
+<head>
+    <link rel="stylesheet" href="index.css">
+    <title>
+        IT Infrastructure Monitoring Dashboard
+    </title>
+</head>
+
+<body class="body">
+    <h1 class="center" id="main-title">
+        IT Infrastructure Monitoring Dashboard
+    </h1>
+    <div class="box" id="total">
+        <p class="true-center"> total </p>
+    </div>
+    <div class="box" id="online">
+        <p class="true-center"> online </p>
+    </div>
+    <div class="box" id="offline">
+        <p class="true-center"> offline </p>
+    </div>
+    <div class="box" id="warning">
+        <p class="true-center"> warning </p>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Device Name</th>
+                <th>IP Address</th>
+                <th>Type</th>
+                <th>Location</th>
+                <th>Status</th>
+                <th>Last Seen</th>
+                
+            </tr>
+        </thead>
+        <tbody id="table"></tbody>
+    </table>
+    <script src="table-data.js"></script>
+</body>
+
 </html>

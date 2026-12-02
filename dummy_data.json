@@ -1,0 +1,58 @@
+[
+  {
+    "deviceName": "Core-Switch-01",
+    "ipAddress": "192.168.1.1",
+    "type": "Switch",
+    "location": "Server Room A",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:15:04"
+  },
+  {
+    "deviceName": "Edge-Firewall-GW",
+    "ipAddress": "192.168.1.254",
+    "type": "Firewall",
+    "location": "Network Rack 1",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:17:42"
+  },
+  {
+    "deviceName": "AP-Floor2-East",
+    "ipAddress": "192.168.10.42",
+    "type": "Access Point",
+    "location": "Floor 2 East Wing",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:10:19"
+  },
+  {
+    "deviceName": "NAS-Backup-02",
+    "ipAddress": "192.168.2.15",
+    "type": "Storage Server",
+    "location": "Server Room B",
+    "status": "Warning",
+    "lastSeen": "2026-12-02 11:48:00"
+  },
+  {
+    "deviceName": "Camera-Lobby-Main",
+    "ipAddress": "192.168.20.108",
+    "type": "IP Camera",
+    "location": "Main Entrance",
+    "status": "Offline",
+    "lastSeen": "2026-12-02 08:32:11"
+  },
+  {
+    "deviceName": "PrintServer-Lab3",
+    "ipAddress": "192.168.5.88",
+    "type": "Printer",
+    "location": "Lab 3",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:01:55"
+  },
+  {
+    "deviceName": "Sensor-Temp-Rack4",
+    "ipAddress": "192.168.30.19",
+    "type": "IoT Sensor",
+    "location": "Server Room A",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:16:30"
+  }
+]

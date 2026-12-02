@@ -18,6 +18,10 @@
     position: relative;
 }
 
+.box:hover{
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+   
 .true-center{
     display: grid;
     place-items: center;
@@ -51,4 +55,17 @@
     position: absolute;
     left:1300px;
     top: 200px
+}
+
+table{
+    position: fixed;
+    left:280px;
+    top: 500px;
+    border-collapse: collapse;
+    width: 70%;
+    height: 30%;
+}
+
+th, td {
+  border: 1px solid #94a3b8; /* outer + inner grid lines */
 }
