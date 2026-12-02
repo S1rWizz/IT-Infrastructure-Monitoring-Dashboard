@@ -40,39 +40,39 @@ body {
 #total {
   position: absolute;
   left: 250px;
-  top: 200px;
+  top: 150px;
 }
 
 #online {
   position: absolute;
   left: 600px;
-  top: 200px;
+  top: 150px;
 }
 
 #offline {
   position: absolute;
   left: 950px;
-  top: 200px;
+  top: 150px;
 }
 
 #warning {
   position: absolute;
   left: 1300px;
-  top: 200px;
+  top:150px;
 }
 
 #search-bar {
   position: absolute;
   border-radius: 8px;
   left: 280px;
-  top: 490px;
+  top: 450px;
   padding: 6px 10px;
 }
 
 
 table {
   position: static;
-  margin-top: 460px;
+  margin-top: 430px;
   margin-left: 280px;
   border-collapse: collapse;
   width: 70%;
