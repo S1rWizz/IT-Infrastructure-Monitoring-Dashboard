@@ -8,12 +8,68 @@
     "lastSeen": "2026-12-02 12:15:04"
   },
   {
+    "deviceName": "Core-Switch-02",
+    "ipAddress": "192.168.1.2",
+    "type": "Switch",
+    "location": "Server Room A",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:18:10"
+  },
+  {
     "deviceName": "Edge-Firewall-GW",
     "ipAddress": "192.168.1.254",
     "type": "Firewall",
     "location": "Network Rack 1",
     "status": "Online",
     "lastSeen": "2026-12-02 12:17:42"
+  },
+  {
+    "deviceName": "Dist-Switch-Floor1",
+    "ipAddress": "192.168.2.10",
+    "type": "Switch",
+    "location": "Floor 1 IDF Closet",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:14:22"
+  },
+  {
+    "deviceName": "Dist-Switch-Floor2",
+    "ipAddress": "192.168.2.11",
+    "type": "Switch",
+    "location": "Floor 2 IDF Closet",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:13:59"
+  },
+  {
+    "deviceName": "Dist-Switch-Floor3",
+    "ipAddress": "192.168.2.12",
+    "type": "Switch",
+    "location": "Floor 3 IDF Closet",
+    "status": "Warning",
+    "lastSeen": "2026-12-02 11:52:18"
+  },
+  {
+    "deviceName": "AP-Lobby-West",
+    "ipAddress": "192.168.10.11",
+    "type": "Access Point",
+    "location": "Main Entrance West",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:16:05"
+  },
+  {
+    "deviceName": "AP-Floor1-North",
+    "ipAddress": "192.168.10.21",
+    "type": "Access Point",
+    "location": "Floor 1 North Wing",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:12:44"
+  },
+  {
+    "deviceName": "AP-Floor1-South",
+    "ipAddress": "192.168.10.22",
+    "type": "Access Point",
+    "location": "Floor 1 South Wing",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:15:31"
   },
   {
     "deviceName": "AP-Floor2-East",
@@ -24,12 +80,124 @@
     "lastSeen": "2026-12-02 12:10:19"
   },
   {
+    "deviceName": "AP-Floor2-West",
+    "ipAddress": "192.168.10.43",
+    "type": "Access Point",
+    "location": "Floor 2 West Wing",
+    "status": "Offline",
+    "lastSeen": "2026-12-02 09:41:02"
+  },
+  {
+    "deviceName": "AP-Floor3-Conference",
+    "ipAddress": "192.168.10.61",
+    "type": "Access Point",
+    "location": "Boardroom 3A",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:18:50"
+  },
+  {
+    "deviceName": "SRV-App-Prod-01",
+    "ipAddress": "192.168.4.10",
+    "type": "Application Server",
+    "location": "Server Room A",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:19:01"
+  },
+  {
+    "deviceName": "SRV-App-Prod-02",
+    "ipAddress": "192.168.4.11",
+    "type": "Application Server",
+    "location": "Server Room A",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:18:58"
+  },
+  {
+    "deviceName": "SRV-DB-Primary",
+    "ipAddress": "192.168.4.20",
+    "type": "Database Server",
+    "location": "Server Room A",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:19:03"
+  },
+  {
+    "deviceName": "SRV-DB-Replica",
+    "ipAddress": "192.168.4.21",
+    "type": "Database Server",
+    "location": "Server Room B",
+    "status": "Warning",
+    "lastSeen": "2026-12-02 11:59:40"
+  },
+  {
+    "deviceName": "SRV-Auth-LDAP-01",
+    "ipAddress": "192.168.4.30",
+    "type": "Identity Server",
+    "location": "Server Room A",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:17:12"
+  },
+  {
+    "deviceName": "SRV-DNS-Internal",
+    "ipAddress": "192.168.4.35",
+    "type": "DNS Server",
+    "location": "Network Rack 2",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:18:27"
+  },
+  {
+    "deviceName": "SRV-Monitoring-01",
+    "ipAddress": "192.168.4.40",
+    "type": "Monitoring Server",
+    "location": "Network Rack 2",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:19:00"
+  },
+  {
+    "deviceName": "NAS-Backup-01",
+    "ipAddress": "192.168.2.14",
+    "type": "Storage Server",
+    "location": "Server Room A",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:11:36"
+  },
+  {
     "deviceName": "NAS-Backup-02",
     "ipAddress": "192.168.2.15",
     "type": "Storage Server",
     "location": "Server Room B",
     "status": "Warning",
     "lastSeen": "2026-12-02 11:48:00"
+  },
+  {
+    "deviceName": "SAN-Array-Rack3",
+    "ipAddress": "192.168.2.50",
+    "type": "Storage Array",
+    "location": "Server Room B",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:16:48"
+  },
+  {
+    "deviceName": "UPS-Rack1-Main",
+    "ipAddress": "192.168.50.1",
+    "type": "UPS",
+    "location": "Network Rack 1",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:18:15"
+  },
+  {
+    "deviceName": "UPS-ServerRoomA",
+    "ipAddress": "192.168.50.2",
+    "type": "UPS",
+    "location": "Server Room A",
+    "status": "Warning",
+    "lastSeen": "2026-12-02 11:44:29"
+  },
+  {
+    "deviceName": "UPS-ServerRoomB",
+    "ipAddress": "192.168.50.3",
+    "type": "UPS",
+    "location": "Server Room B",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:17:09"
   },
   {
     "deviceName": "Camera-Lobby-Main",
@@ -40,6 +208,38 @@
     "lastSeen": "2026-12-02 08:32:11"
   },
   {
+    "deviceName": "Camera-LoadingDock",
+    "ipAddress": "192.168.20.109",
+    "type": "IP Camera",
+    "location": "Rear Loading Dock",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:18:40"
+  },
+  {
+    "deviceName": "Camera-Corridor-F2",
+    "ipAddress": "192.168.20.115",
+    "type": "IP Camera",
+    "location": "Floor 2 Corridor",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:17:55"
+  },
+  {
+    "deviceName": "Camera-Parking-Gate",
+    "ipAddress": "192.168.20.122",
+    "type": "IP Camera",
+    "location": "Parking Gate A",
+    "status": "Offline",
+    "lastSeen": "2026-12-02 07:19:47"
+  },
+  {
+    "deviceName": "PrintServer-Lab1",
+    "ipAddress": "192.168.5.81",
+    "type": "Printer",
+    "location": "Lab 1",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:05:12"
+  },
+  {
     "deviceName": "PrintServer-Lab3",
     "ipAddress": "192.168.5.88",
     "type": "Printer",
@@ -48,11 +248,75 @@
     "lastSeen": "2026-12-02 12:01:55"
   },
   {
+    "deviceName": "PrintServer-Admin",
+    "ipAddress": "192.168.5.90",
+    "type": "Printer",
+    "location": "Admin Office Floor 1",
+    "status": "Offline",
+    "lastSeen": "2026-12-02 10:15:33"
+  },
+  {
+    "deviceName": "Sensor-Temp-Rack1",
+    "ipAddress": "192.168.30.16",
+    "type": "IoT Sensor",
+    "location": "Network Rack 1",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:18:52"
+  },
+  {
     "deviceName": "Sensor-Temp-Rack4",
     "ipAddress": "192.168.30.19",
     "type": "IoT Sensor",
     "location": "Server Room A",
     "status": "Online",
     "lastSeen": "2026-12-02 12:16:30"
+  },
+  {
+    "deviceName": "Sensor-Humidity-Rack4",
+    "ipAddress": "192.168.30.20",
+    "type": "IoT Sensor",
+    "location": "Server Room A",
+    "status": "Warning",
+    "lastSeen": "2026-12-02 11:55:10"
+  },
+  {
+    "deviceName": "Sensor-Leak-RoomB",
+    "ipAddress": "192.168.30.25",
+    "type": "IoT Sensor",
+    "location": "Server Room B",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:18:02"
+  },
+  {
+    "deviceName": "VPN-Gateway-Remote",
+    "ipAddress": "192.168.1.250",
+    "type": "VPN Appliance",
+    "location": "Network Rack 1",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:18:45"
+  },
+  {
+    "deviceName": "LoadBalancer-Web-01",
+    "ipAddress": "192.168.4.5",
+    "type": "Load Balancer",
+    "location": "Network Rack 2",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:19:02"
+  },
+  {
+    "deviceName": "BadgeReader-ServerRoomA",
+    "ipAddress": "192.168.25.10",
+    "type": "Access Controller",
+    "location": "Server Room A Door",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:14:08"
+  },
+  {
+    "deviceName": "BadgeReader-ServerRoomB",
+    "ipAddress": "192.168.25.11",
+    "type": "Access Controller",
+    "location": "Server Room B Door",
+    "status": "Online",
+    "lastSeen": "2026-12-02 12:12:51"
   }
 ]
